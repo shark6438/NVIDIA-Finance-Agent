@@ -1,0 +1,18 @@
+# 敏感信息
+.env
+*.pyc
+__pycache__/
+
+# 数据库与缓存
+chroma_db/
+checkpoints.db
+chunks_cache*.pkl
+
+# 数据文件
+data/*.pdf
+*.md
+!README.md
+
+# 虚拟环境
+.venv/
+env/
